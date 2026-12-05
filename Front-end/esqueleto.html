@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11100e">
+    <meta name="description" content="Organize sua rotina com o Para Fazer!, um planner simples, visual e gratuito.">
+    <title>
+      Para Fazer! — sua rotina em foco
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer>
+    </script>
+  </head>
+  <body>
+
+    <!-- Cabeçalho com a marca e os atalhos de navegação. -->
+
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Para Fazer!, início">
+        <span class="brand-mark" aria-hidden="true">✳</span><span>Para Fazer<span class="brand-dot">!</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#como-funciona">
+          Como funciona
+        </a>
+        <a href="#tarefas">
+          Minhas tarefas
+        </a>
+        <a href="#planner">
+          Planner
+        </a>
+      </nav>
+      <a class="header-cta" href="#tarefas">
+        Organizar meu dia <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <!-- Conteúdo principal da página. -->
+
+    <main id="inicio">
+
+      <!-- Apresentação do site e cartão demonstrativo. -->
+
+      <section class="hero page-wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> SEU DIA, NO SEU RITMO
+          </p>
+          <h1 id="hero-title">
+            Você está tendo muita dificuldade em organizar as suas tarefas?<br><span>Pois os seus problemas acabaram!</span>
+          </h1>
+          <p class="hero-text">
+            Tire as ideias da cabeça, monte uma rotina leve e acompanhe cada pequena conquista em um só lugar.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#tarefas">
+              Começar agora <span aria-hidden="true">→</span>
+            </a>
+            <a class="text-link" href="#como-funciona">
+              Veja como funciona <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span>☀</span><span>✦</span><span>✓</span>
+            </div>
+            <p>
+              <strong>Um passo de cada vez.</strong><br>Seu progresso merece ser visto.
+            </p>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Prévia ilustrativa do planner Para Fazer">
+          <div class="glow glow-one">
+          </div>
+          <div class="glow glow-two">
+          </div>
+          <div class="preview-hitbox" tabindex="0" aria-label="Cartão de prévia. Passe o mouse sobre a carta para girar.">
+            <div class="preview-window">
+              <div class="preview-face">
+                <div class="window-top">
+                  <div class="window-dots">
+                    <i></i><i></i><i></i>
+                  </div>
+                  <span>MEU DIA <b>·</b> QUARTA, 05 DEZ</span><span class="window-menu">•••</span>
+                </div>
+                <div class="preview-content">
+                  <div class="preview-heading">
+                    <div>
+                      <small>UM DIA DE CADA VEZ</small>
+                      <h2>
+                        Vamos com calma.
+                      </h2>
+                    </div>
+                    <span class="sun-icon">☼</span>
+                  </div>
+                  <div class="preview-progress">
+                    <div>
+                      <span>Seu ritmo hoje</span><b>2 de 4</b>
+                    </div>
+                    <div class="progress-track">
+                      <span></span>
+                    </div>
+                  </div>
+                  <div class="preview-task done">
+                    <span class="preview-check">✓</span><span>Arrumar a mochila</span><small>08:00</small>
+                  </div>
+                  <div class="preview-task">
+                    <span class="preview-check"></span><span>Estudar para a prova</span><small>10:30</small><b>★</b>
+                  </div>
+                  <div class="preview-task">
+                    <span class="preview-check"></span><span>Fazer uma pausa</span><small>12:00</small>
+                  </div>
+                  <div class="preview-task">
+                    <span class="preview-check"></span><span>Revisar anotações</span><small>15:00</small>
+                  </div>
+                  <div class="preview-note">
+                    <span>✦</span>
+                    <p>
+                      <b>Uma coisa por vez.</b><br>Você está indo muito bem!
+                    </p>
+                    <span class="note-spark">✧</span>
+                  </div>
+                </div>
+                <div class="preview-bottom">
+                  <span>✳</span> cada tarefa concluída é uma vitória
+                </div>
+              </div>
+              <div class="preview-back" aria-hidden="true">
+                <span>✳</span><strong>Para Fazer!</strong><small>UM PASSO DE CADA VEZ</small><i>✦</i>
+              </div>
+            </div>
+          </div>
+          <div class="float-chip chip-top">
+            <span>✦</span> Seu foco está brilhando
+          </div>
+          <div class="float-chip chip-bottom">
+            <span>✓</span> progresso salvo
+          </div>
+        </div>
+      </section>
+
+      <!-- Explica visualmente os três passos de uso. -->
+       <!-- Anote, Planeje e Conclua. Só uma nota para o funcionamento do site-->
+
+      <section class="how-section" id="como-funciona" aria-labelledby="how-title">
+        <div class="page-wrap">
+          <div class="section-heading centered">
+            <p class="eyebrow">
+              FÁCIL COMO 1, 2, 3
+            </p>
+            <h2 id="how-title">
+              Organizar pode ser <span>bem simples.</span>
+            </h2>
+            <p>
+              Comece pequeno. O próximo passo aparece depois.
+            </p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-art art-one">
+                <span class="art-sun">☼</span>
+                <div class="art-paper">
+                  <span class="art-plus">+</span><i></i><i></i><i></i>
+                </div>
+                <span class="art-pencil">✎</span>
+              </div>
+              <div class="step-label">
+                <span>01</span>
+                <h3>
+                  Anote
+                </h3>
+              </div>
+              <p>
+                Escreva o que precisa fazer. Pode ser uma tarefa grande ou pequenininha.
+              </p>
+            </article>
+            <article class="step-card">
+              <div class="step-art art-two">
+                <div class="art-clock">
+                  ◷<small>10:30</small>
+                </div>
+                <span class="art-orbit">✦</span><span class="art-dot"></span>
+              </div>
+              <div class="step-label">
+                <span>02</span>
+                <h3>
+                  Planeje
+                </h3>
+              </div>
+              <p>
+                Escolha uma data e um horário que façam sentido para você.
+              </p>
+            </article>
+            <article class="step-card">
+              <div class="step-art art-three">
+                <div class="art-checklist">
+                  <span>✓</span><i></i><span>✓</span><i></i><span class="empty-check"></span><i></i>
+                </div>
+                <span class="art-star">★</span><span class="art-confetti">✳</span>
+              </div>
+              <div class="step-label">
+                <span>03</span>
+                <h3>
+                  Conclua
+                </h3>
+              </div>
+              <p>
+                Marque como feita e comemore. Cada passo conta!
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Formulário, resumo e controles das tarefas. -->
+
+      <section class="workspace page-wrap" id="tarefas" aria-labelledby="tasks-title">
+        <div class="workspace-intro">
+          <div>
+            <p class="eyebrow">
+              SEU CANTINHO DE ORGANIZAÇÃO
+            </p>
+            <h2 id="tasks-title">
+              Qual a sua tarefa <span>para hoje?</span>
+            </h2>
+            <p>
+              Adicione uma tarefa; ela fica salva nesta aba durante a sessão.
+            </p>
+          </div>
+          <div class="today-pill">
+            <span>☼</span>
+            <div>
+              <small>HOJE É</small><b id="today-label">—</b>
+            </div>
+          </div>
+        </div>
+        <div class="dashboard-grid">
+          <section class="task-panel panel" aria-labelledby="form-title">
+            <div class="panel-heading">
+              <div>
+                <span class="panel-kicker">✳ NOVA TAREFA</span>
+                <h3 id="form-title">
+                  O que vamos fazer?
+                </h3>
+              </div>
+              <span class="heading-icon">✎</span>
+            </div>
+            <form id="task-form">
+              <label class="field-label" for="task-title">
+                Nome da tarefa <span>*</span>
+              </label>
+              <div class="title-input-wrap">
+                <input id="task-title" name="title" type="text" maxlength="90" placeholder="Ex.: estudar para a prova" required>
+                <button class="add-button" type="submit" aria-label="Adicionar tarefa">
+                  +
+                </button>
+              </div>
+              <p class="field-hint">
+                Uma frase curtinha já resolve. Você consegue!
+              </p>
+              <div class="form-grid">
+                <div class="field">
+                  <label class="field-label" for="start-date">
+                    Data de início
+                  </label>
+                  <input id="start-date" name="startDate" type="date">
+                </div>
+                <div class="field">
+                  <label class="field-label" for="end-date">
+                    Data de fim
+                  </label>
+                  <input id="end-date" name="endDate" type="date">
+                </div>
+                <div class="field">
+                  <label class="field-label" for="start-time">
+                    Hora de início
+                  </label>
+                  <input id="start-time" name="startTime" type="time">
+                </div>
+                <div class="field">
+                  <label class="field-label" for="end-time">
+                    Hora de finalização
+                  </label>
+                  <input id="end-time" name="endTime" type="time">
+                </div>
+              </div>
+              <fieldset class="duration-field">
+                <legend>
+                  Tempo esperado para terminar
+                </legend>
+                <div class="duration-inputs">
+                  <label>
+                    <input name="durationDays" type="number" min="0" max="365" placeholder="0"><span>dias</span>
+                  </label>
+                  <label>
+                    <input name="durationHours" type="number" min="0" max="23" placeholder="0"><span>horas</span>
+                  </label>
+                  <label>
+                    <input name="durationMinutes" type="number" min="0" max="59" placeholder="0"><span>min</span>
+                  </label>
+                </div>
+              </fieldset>
+              <div class="form-bottom">
+                <label class="important-toggle">
+                  <input id="task-important" name="important" type="checkbox"><span class="star-toggle" aria-hidden="true">★</span> Marcar como importante
+                </label>
+                <button class="button button-primary save-button" type="submit">
+                  Adicionar tarefa <span aria-hidden="true">+</span>
+                </button>
+              </div>
+              <p class="form-message" id="form-message" role="status" aria-live="polite">
+              </p>
+            </form>
+          </section>
+          <aside class="overview-panel panel" aria-labelledby="overview-title">
+            <div class="panel-heading">
+              <div>
+                <span class="panel-kicker">✦ UM OLHAR GERAL</span>
+                <h3 id="overview-title">
+                  Seu progresso
+                </h3>
+              </div>
+              <span class="heading-icon">◉</span>
+            </div>
+            <div class="overview-total">
+              <span class="total-icon">✓</span>
+              <div>
+                <strong id="total-count">0</strong><span>tarefas no total</span>
+              </div>
+            </div>
+            <div class="stats-list">
+              <div>
+                <span><i class="status-dot dot-pending"></i>Para concluir</span><b id="pending-count">0</b>
+              </div>
+              <div>
+                <span><i class="status-dot dot-done"></i>Concluídas</span><b id="done-count">0</b>
+              </div>
+              <div>
+                <span><i class="status-dot dot-important"></i>Importantes</span><b id="important-count">0</b>
+              </div>
+            </div>
+            <div class="completion-box">
+              <div>
+                <span>Seu dia em progresso</span><b id="completion-label">0%</b>
+              </div>
+              <div class="progress-track">
+                <span id="completion-bar"></span>
+              </div>
+              <p id="completion-message">
+                Toda jornada começa com uma tarefa.
+              </p>
+            </div>
+            <div class="overview-quote">
+              <span>✧</span>
+              <p>
+                Não precisa fazer tudo hoje.<br><b>Comece pelo próximo passo.</b>
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Histórico, filtros e gráfico semanal. -->
+
+      <section class="planner-section page-wrap" id="planner" aria-labelledby="planner-title">
+        <div class="planner-heading">
+          <div>
+            <p class="eyebrow">
+              SEU MINI PLANNER
+            </p>
+            <h2 id="planner-title">
+              Tarefas, <span>com clareza.</span>
+            </h2>
+            <p>
+              Veja o que falta e relembre tudo o que já conseguiu fazer.
+            </p>
+          </div>
+          <div class="planner-total">
+            <strong id="planner-done-total">0</strong><span>tarefas<br>concluídas</span>
+          </div>
+        </div>
+        <div class="planner-panel panel">
+          <div class="planner-toolbar">
+            <div class="filter-tabs" role="group" aria-label="Filtrar tarefas">
+              <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">
+                Todas <span id="filter-all-count">0</span>
+              </button>
+              <button class="filter-button" type="button" data-filter="pending" aria-pressed="false">
+                A concluir <span id="filter-pending-count">0</span>
+              </button>
+              <button class="filter-button" type="button" data-filter="done" aria-pressed="false">
+                Concluídas <span id="filter-done-count">0</span>
+              </button>
+              <button class="filter-button" type="button" data-filter="important" aria-pressed="false">
+                Importante! <span id="filter-important-count">0</span>
+              </button>
+            </div>
+            <label class="sort-control" for="sort-tasks">
+              Organizar
+              <select id="sort-tasks">
+                <option value="date">
+                  Por data
+                </option>
+                <option value="created">
+                  Mais recentes
+                </option>
+                <option value="important">
+                  Importantes primeiro
+                </option>
+              </select>
+            </label>
+          </div>
+          <div class="planner-content-grid fase-sem-grafico">
+            <div class="planner-list-column">
+              <div class="task-list-heading">
+                <span>SUAS TAREFAS</span><span>STATUS</span>
+              </div>
+              <ol class="task-list" id="task-list" aria-live="polite">
+              </ol>
+              <div class="empty-state" id="empty-state">
+                <span>✦</span>
+                <h3>
+                  A lista está prontinha para você!
+                </h3>
+                <p>
+                  Adicione sua primeira tarefa ali em cima.<br>Ela vai aparecer aqui com todo carinho.
+                </p>
+                <a href="#task-title">
+                  + Criar minha primeira tarefa
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="planner-footer">
+            <span><span class="footer-spark">✳</span> Suas tarefas ficam nesta sessão.</span>
+            <button type="button" id="clear-done" class="clear-button">
+              Limpar concluídas
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chamada final para adicionar uma tarefa. -->
+       <!-- Ficará no final do site, e levará de volta ao início-->
+
+      <section class="closing-banner page-wrap" aria-label="Mensagem de incentivo">
+        <div class="closing-spark">
+          ✳
+        </div>
+        <div>
+          <p>
+            UM PASSO DE CADA VEZ
+          </p>
+          <h2>
+            Você está construindo<br>uma rotina <span>que é sua.</span>
+          </h2>
+        </div>
+        <a class="button button-light" href="#tarefas">
+          Adicionar uma tarefa <span aria-hidden="true">↗</span>
+        </a>
+        <span class="banner-orbit orbit-a">✦</span><span class="banner-orbit orbit-b">✧</span>
+      </section>
+    </main>
+
+    <!-- Identificação do projeto e créditos acadêmicos. -->
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="#inicio">
+          <span class="brand-mark" aria-hidden="true">✳</span><span>Para Fazer<span class="brand-dot">!</span></span>
+        </a>
+        <p>
+          Pequenos passos também levam longe.
+        </p>
+        <a class="back-top" href="#inicio">
+          Voltar ao topo ↑
+        </a>
+      </div>
+      <div class="footer-credit">
+        <p>
+          Projeto WEB CODE <span>·</span> UNAMA Parque Shopping
+        </p>
+        <p>
+          <strong>Enzo Menezes Queiroz</strong><span class="credit-separator">·</span>Matrícula 04225495
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
