@@ -17,9 +17,9 @@ Um planner simples para organizar tarefas, definir prazos e acompanhar pequenas 
 
 ## Arquivos do projeto
 
-- **`esqueleto.html`** — estrutura da página. Usa elementos semânticos como `header`, `nav`, `main`, `section` e `footer`.
-- **`estilo.css`** — cores, tipografia, layout responsivo, efeitos visuais e animação da carta.
-- **`letsdoit.js`** — validação do formulário, criação e atualização de tarefas, filtros, totais, gráfico e armazenamento da sessão.
+- **`index.html`** — estrutura da página. Usa elementos semânticos como `header`, `nav`, `main`, `section` e `footer`.
+- **`styless.css`** — cores, tipografia, layout responsivo, efeitos visuais e animação da carta.
+- **`script.js`** — validação do formulário, criação e atualização de tarefas, filtros, totais, gráfico e armazenamento da sessão.
 - **`README.md`** — explicação do projeto e instruções para executá-lo e publicá-lo.
 
 ### Como funciona o JavaScript
